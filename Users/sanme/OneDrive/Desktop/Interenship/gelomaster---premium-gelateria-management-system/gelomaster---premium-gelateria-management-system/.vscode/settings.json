@@ -1,0 +1,11 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "gelateria-sqlite",
+            "database": "${workspaceFolder:gelomaster---premium-gelateria-management-system}/gelateria.db"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}

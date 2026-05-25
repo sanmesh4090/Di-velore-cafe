@@ -1,0 +1,5 @@
+{
+  "name": "GeloMaster - Premium Gelateria Management System",
+  "description": "A comprehensive full-stack management system for gelaterias featuring customer ordering, admin dashboard with tabular analytics, expense tracking, and automated PDF reporting.",
+  "requestFramePermissions": []
+}
